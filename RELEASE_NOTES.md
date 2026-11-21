@@ -1,5 +1,11 @@
 # DeskGrid release notes
 
+## 1.3.0 (November 2026), important fix, please update
+
+- **Fixed:** on Windows 11 24H2 and newer, grids could be invisible, so files moved into them by *Organize my desktop* or by rules seemed to disappear. They were never deleted; they were safe in the hidden `DeskGrid` folder on the desktop. Grids now show on these Windows versions, stay put when you press Windows key + D, and still sit behind the windows you're working in.
+- **New safety check:** before DeskGrid moves any file into a grid (*Organize my desktop*, rules, *Sort desktop now*), it confirms the grid is really showing on screen. If it can't confirm that, it moves nothing and tells you why.
+- **Friendlier to security software:** quick-hide no longer uses a system-wide mouse hook or reads Explorer's memory, which tools such as SentinelOne and Huntress treat as suspicious. It now uses standard Windows input.
+
 ## 1.2.1 (November 2026)
 
 - DeskGrid now has its own page at **https://dialsoft.com/deskgrid/** with the download, video, release notes and manual. Help → User manual, Watch the video, About and the installer's Finish page now open it.

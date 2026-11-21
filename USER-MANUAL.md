@@ -1,6 +1,6 @@
 # DeskGrid — User Manual
 
-*Version 1.2.1 · Dialsoft LLC · Windows 10 and 11*
+*Version 1.3.0 · Dialsoft LLC · Windows 10 and 11*
 
 DeskGrid tidies your Windows desktop into shaded, labeled boxes called **grids**. Each grid holds the icons you put in it and can be named, colored, made more or less see-through, rolled up out of the way, locked in place, or hidden with a double-click. A **Folder Portal** is a grid that shows a folder you already have, like Documents or a network share.
 
@@ -71,7 +71,7 @@ A rule says "files like this go into that grid". Rules are checked from the top 
 
 When **Automatic sorting** is on, a new file that lands on the desktop is moved into its grid about 3 seconds after it arrives. DeskGrid waits until downloads and copies have finished first. **Sort desktop now** applies the rules to everything that is already on the desktop.
 
-**Organize my desktop** sets all of this up in one go. It shows you its plan first, then makes a grid for each kind of thing on your desktop, moves the items in, and adds the rules. Some shortcuts belong to every user of the PC (they live in the Public Desktop folder). Moving those needs administrator permission, so Windows asks you once.
+**Organize my desktop** sets all of this up in one go. Before it moves anything, it checks that its grids are really showing on your screen; if they aren't (or your open windows cover them), it moves nothing and tells you. It shows you its plan first, then makes a grid for each kind of thing on your desktop, moves the items in, and adds the rules. Some shortcuts belong to every user of the PC (they live in the Public Desktop folder). Moving those needs administrator permission, so Windows asks you once.
 
 ## 5. Quick-hide and Peek
 
