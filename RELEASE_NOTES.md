@@ -1,5 +1,9 @@
 # DeskGrid release notes
 
+## 1.3.1 (November 2026)
+
+- **Fixed:** right-clicking the DeskGrid icon by the clock did nothing, because the menu closed the instant it opened.
+
 ## 1.3.0 (November 2026), important fix, please update
 
 - **Fixed:** on Windows 11 24H2 and newer, grids could be invisible, so files moved into them by *Organize my desktop* or by rules seemed to disappear. They were never deleted; they were safe in the hidden `DeskGrid` folder on the desktop. Grids now show on these Windows versions, stay put when you press Windows key + D, and still sit behind the windows you're working in.
