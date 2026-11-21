@@ -1,6 +1,6 @@
 # DeskGrid — User Manual
 
-*Version 1.2.0 · Dialsoft LLC · Windows 10 and 11*
+*Version 1.2.1 · Dialsoft LLC · Windows 10 and 11*
 
 DeskGrid tidies your Windows desktop into shaded, labeled boxes called **grids**. Each grid holds the icons you put in it and can be named, colored, made more or less see-through, rolled up out of the way, locked in place, or hidden with a double-click. A **Folder Portal** is a grid that shows a folder you already have, like Documents or a network share.
 
@@ -8,9 +8,9 @@ DeskGrid tidies your Windows desktop into shaded, labeled boxes called **grids**
 
 ## 1. Getting started
 
-**Install it (recommended).** Download and run `DeskGrid-Setup.exe`. Setup needs no administrator password. It adds DeskGrid to the Start menu, starts it with Windows, and adds an uninstaller under **Settings → Apps → Installed apps**. Windows may show a blue "Windows protected your PC" box the first time, because the installer is new; click **More info**, then **Run anyway**.
+**Install it (recommended).** Download `DeskGrid-Setup.exe` from **dialsoft.com/deskgrid** and run it. Setup needs no administrator password. It adds DeskGrid to the Start menu, starts it with Windows, and adds an uninstaller under **Settings → Apps → Installed apps**. Windows may show a blue "Windows protected your PC" box the first time, because the installer is new; click **More info**, then **Run anyway**.
 
-**Or run it without installing.** Download `DeskGrid.exe`, put it somewhere permanent such as your **Documents** folder, and double-click it.
+**Or run it without installing.** Download the portable `DeskGrid.exe` from the same page, put it somewhere permanent such as your **Documents** folder, and double-click it.
 
 Either way:
 

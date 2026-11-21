@@ -20,6 +20,7 @@ Windows may show a blue "Windows protected your PC" box the first time, because 
 
 DeskGrid updates itself automatically either way.
 
+- **[DeskGrid on dialsoft.com](https://dialsoft.com/deskgrid/)**: pictures, video, manual and download
 - [Watch the 2-minute video](deskgrid-explainer.mp4)
 - [What's new](RELEASE_NOTES.md)
 - [User manual](USER-MANUAL.md)

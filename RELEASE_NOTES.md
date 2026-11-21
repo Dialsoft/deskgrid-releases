@@ -1,5 +1,9 @@
 # DeskGrid release notes
 
+## 1.2.1 (November 2026)
+
+- DeskGrid now has its own page at **https://dialsoft.com/deskgrid/** with the download, video, release notes and manual. Help → User manual, Watch the video, About and the installer's Finish page now open it.
+
 ## 1.2.0 (November 2026)
 
 - **New: an installer, `DeskGrid-Setup.exe`.** It needs no administrator password, adds DeskGrid to the Start menu, starts it with Windows, and adds an uninstaller under Settings → Apps. The single-file `DeskGrid.exe` still works for anyone who prefers not to install.
