@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "exe": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid.exe",
-  "sha256": "926eb077462f2fd70a8aaa50a66bedf1b70051b4056132fc583e535b9ab21515",
-  "size": 917504,
+  "sha256": "f31b6c7921e9ca67aa8746136c1dd34231664984b2a831b0a463cf4049d3b148",
+  "size": 928256,
   "setup": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid-Setup.exe",
-  "setup_sha256": "05c588dee74f04f4138083ec602ea6eb8c78bed4b18228076b8c354c5639e25d",
-  "setup_size": 898645,
-  "published": "2026-11-20",
-  "notes": "DeskGrid now has its own page on dialsoft.com/deskgrid with the download, video, release notes and manual.",
+  "setup_sha256": "3dd61d9093471a20763b68c485aae4cb97c866525265eb58e7037f68ec7fe4ef",
+  "setup_size": 900963,
+  "published": "2026-11-21",
+  "notes": "Important fix: grids could be invisible on Windows 11 24H2 and newer. DeskGrid now checks grids are showing before moving any file.",
   "page": "https://dialsoft.com/deskgrid/"
 }
