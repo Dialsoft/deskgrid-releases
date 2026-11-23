@@ -1,5 +1,10 @@
 # DeskGrid release notes
 
+## 1.3.2 (November 2026)
+
+- **New grids start on the right side of the screen.** Windows lines desktop icons up on the left, so new grids used to land on top of them. *Organize my desktop* now lays its grids out in the same order as before, pushed over to the right edge. Grids you already have stay exactly where you put them.
+- **Fixed:** on a PC that was still busy starting up, DeskGrid could wrongly decide its grids were not showing and pause sorting until its next start. The check is now more patient, tells a busy or unreadable screen apart from a real problem, and tries again by itself. The warning by the clock only appears if it keeps failing.
+
 ## 1.3.1 (November 2026)
 
 - **Fixed:** right-clicking the DeskGrid icon by the clock did nothing, because the menu closed the instant it opened.

@@ -1,12 +1,12 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "exe": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid.exe",
-  "sha256": "dc4aebe6461d45db4542eed91b23278bed66d9f6ea31c44f13d8c9ab2fb258c8",
-  "size": 928768,
+  "sha256": "6bf59df27b53e26cf542148699d20957379e37e294d8091754990ed5d636f032",
+  "size": 933376,
   "setup": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid-Setup.exe",
-  "setup_sha256": "d742f81bc14df52686fade38afcbb919fa9471ad2b07df8e4d357a29b66c1b00",
-  "setup_size": 901104,
-  "published": "2026-11-21",
-  "notes": "Fixed: right-clicking the DeskGrid icon by the clock did nothing.",
+  "setup_sha256": "710907028e838dba8c62eaf9be8164a821fe73d0d7a51a405588f28aa2fe06dc",
+  "setup_size": 901892,
+  "published": "2026-11-22",
+  "notes": "New grids now start on the right side of the screen, clear of your desktop icons. Also fixes a false 'grids aren't showing' warning on a PC that is still starting up.",
   "page": "https://dialsoft.com/deskgrid/"
 }
