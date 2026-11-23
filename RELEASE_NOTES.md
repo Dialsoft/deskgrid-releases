@@ -1,5 +1,9 @@
 # DeskGrid release notes
 
+## 1.3.3 (November 2026)
+
+- **New: Line up on the right** (Home tab, and the menu by the clock). One click re-arranges every grid into neat columns against the right edge of the screen, each sized to fit what is inside it, so the desktop icons on the left are no longer covered. Use it to move grids made by an older version. No files are moved.
+
 ## 1.3.2 (November 2026)
 
 - **New grids start on the right side of the screen.** Windows lines desktop icons up on the left, so new grids used to land on top of them. *Organize my desktop* now lays its grids out in the same order as before, pushed over to the right edge. Grids you already have stay exactly where you put them.

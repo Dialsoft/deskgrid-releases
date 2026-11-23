@@ -1,12 +1,12 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "exe": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid.exe",
-  "sha256": "6bf59df27b53e26cf542148699d20957379e37e294d8091754990ed5d636f032",
-  "size": 933376,
+  "sha256": "cd961f9b7fa47c8352575ebf857524e336cd659a3a238bbea9dad0e4ce305eab",
+  "size": 937472,
   "setup": "https://raw.githubusercontent.com/Dialsoft/deskgrid-releases/main/DeskGrid-Setup.exe",
-  "setup_sha256": "710907028e838dba8c62eaf9be8164a821fe73d0d7a51a405588f28aa2fe06dc",
-  "setup_size": 901892,
+  "setup_sha256": "6b25cfcdc765af0221897351b563117b5f1a50442c83cb44d74b76ca9c1fd789",
+  "setup_size": 902760,
   "published": "2026-11-22",
-  "notes": "New grids now start on the right side of the screen, clear of your desktop icons. Also fixes a false 'grids aren't showing' warning on a PC that is still starting up.",
+  "notes": "New: Line up on the right (Home tab) moves every grid to the right side of the screen, clear of your desktop icons. New grids also start on the right, and a false 'grids aren't showing' warning at start-up is fixed.",
   "page": "https://dialsoft.com/deskgrid/"
 }
